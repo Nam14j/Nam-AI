@@ -1,0 +1,3 @@
+# Requirements for Nam-AI
+opencv-python
+mediapipe
